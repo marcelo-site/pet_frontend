@@ -10,7 +10,6 @@ function Login() {
     const {login} = useContext(Context)
 
     function handleChange(e) {
-        console.log(user)
         seTuser({ ...user, [e.target.name]: e.target.value })
     }
     function handleSubmit(e) {
