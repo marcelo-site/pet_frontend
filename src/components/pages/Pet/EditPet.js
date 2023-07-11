@@ -3,8 +3,6 @@ import api from '../../../utils/api'
 import { useState, useEffect} from 'react'
 import { useParams } from 'react-router-dom'
 
-import styles from './AddPet.module.css'
-
 import PetForm from '../../form/PetForm'
 
 import useFlashMessage from '../../../hooks/useFlashMessage'
@@ -54,8 +52,6 @@ function EditPet() {
             return err.response.data
         })
 
-        console.log(pet)
-        console.log(data.message)
         setFlashMessage(data.message, msgType)
     }
     return (

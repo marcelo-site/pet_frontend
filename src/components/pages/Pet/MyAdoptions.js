@@ -11,7 +11,7 @@ function Myadoptions(id) {
     const [token] = useState(localStorage.getItem('token') || '')
 
     useEffect(() => {
-        api.get(`pets/conclude/${id}`, {
+        api.get(`pets/myadoptions`, {
             headers: {
                 Authorization: `Bearer ${JSON.parse(token)}`
             }
